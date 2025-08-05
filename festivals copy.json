@@ -1,0 +1,52 @@
+[
+    {
+      "name": "Glastonbury",
+      "location": { "lat": 51.155, "lon": -2.585 },
+      "country": "UK",
+      "start_date": "2025-06-25",
+      "end_date": "2025-06-29"
+    },
+    {
+      "name": "Tomorrowland (Weekend 1)",
+      "location": { "lat": 51.0906, "lon": 4.3824 },
+      "country": "Belgium",
+      "start_date": "2025-07-18",
+      "end_date": "2025-07-20"
+    },
+    {
+      "name": "Tomorrowland (Weekend 2)",
+      "location": { "lat": 51.0906, "lon": 4.3824 },
+      "country": "Belgium",
+      "start_date": "2025-07-25",
+      "end_date": "2025-07-27"
+    },
+    {
+      "name": "Boomtown Fair",
+      "location": { "lat": 51.027, "lon": -1.265 },
+      "country": "UK",
+      "start_date": "2025-08-06",
+      "end_date": "2025-08-10"
+    },
+    {
+      "name": "Rampage Open Air",
+      "location": { "lat": 51.111, "lon": 4.408 },
+      "country": "Belgium",
+      "start_date": "2025-07-04",
+      "end_date": "2025-07-06"
+    },
+    {
+      "name": "Sziget Festival",
+      "location": { "lat": 47.545, "lon": 19.046 },
+      "country": "Hungary",
+      "start_date": "2025-08-06",
+      "end_date": "2025-08-11"
+    },
+    {
+      "name": "Creamfields North",
+      "location": { "lat": 53.338, "lon": -2.601 },
+      "country": "UK",
+      "start_date": "2025-08-21",
+      "end_date": "2025-08-24"
+    }
+  ]
+  

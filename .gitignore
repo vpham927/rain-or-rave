@@ -1,0 +1,13 @@
+# API keys and secrets
+api-keys.txt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Node.js projects
+node_modules/
+.env
+
+# Logs
+*.log
