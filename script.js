@@ -1,13 +1,5 @@
 'use strict'
 
-/* https://www.tomorrow.io/ */
-const tomorrowAPI_KEY = 'rqRgii8VFphaJZHYtVzUQREvDAPCsZvj';
-
-/* https://openweathermap.org/ */
-const openWeatherAPI_KEY = 'ef1facdce37442520a208944854829b6';
-
-/* https://www.weatherapi.com/my/ */ 
-const weatherAPI_KEY = '5e5ffc14ec5641d0927124816250208';
 
 const container = document.getElementById('weatherContainer')
 
